@@ -55,11 +55,18 @@ npm start
 최초 복제의 리소스와 기록은 참고용으로 남겨 두었습니다. 현재 페이지는 자체 HTML/CSS/JS, 버스 사진, 로컬 글꼴만 사용합니다.
 
 
-## GitHub 공개 배포
+## GitHub 공개 저장소와 복제
 
-사용자 페이지와 관리자 소스를 함께 관리합니다. 실제 업체·일정 데이터(`data/`), 임시 파일, 참고용 원본은 Git에 포함하지 않습니다.
+[공개 저장소](https://github.com/Fifow1/bus-wash-website)에서 누구나 사용자·관리자 소스를 확인하고 다운로드·복제할 수 있습니다.
 
-- GitHub Pages는 사용자 사이트만 배포합니다. 로그인과 서버 저장이 필요한 관리자는 현재 로컬 실행용입니다.
-- `main` 브랜치에 푸시하면 `.github/workflows/pages.yml`이 검사 후 사용자 사이트를 배포합니다. 저장소 Settings → Pages의 Source는 **GitHub Actions**로 설정합니다.
-- `npm run build:public`으로 공개용 `site-public/`을 생성합니다. 저장소 경로 배포는 `PUBLIC_BASE_PATH=/bus-wash-website`로 설정합니다.
-- 실제 업체·일정 정보를 외부에서 관리하려면 인증 기능과 서버·데이터베이스 호스팅을 별도로 구성해야 합니다.
+```sh
+git clone https://github.com/Fifow1/bus-wash-website.git
+cd bus-wash-website
+npm start
+```
+
+사용자 페이지는 `http://localhost:3000`, 관리자는 `http://localhost:3000/admin`에서 열립니다. Node.js가 필요하며 패키지 추가 설치는 필요하지 않습니다. Windows에서는 `start-local.cmd` 또는 `start-admin.cmd`로 실행할 수 있습니다.
+
+실제 업체·일정 데이터(`data/`), 임시 파일과 참고용 원본은 저장소에 포함하지 않습니다. 복제한 프로젝트는 빈 데이터로 시작하며, 각 PC에서 등록한 정보는 해당 PC에 저장됩니다.
+
+웹사이트 자동 배포는 사용하지 않습니다. GitHub Actions는 코드 검사와 테스트만 실행합니다.
