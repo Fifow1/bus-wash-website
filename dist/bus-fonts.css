@@ -1,0 +1,15 @@
+/* Same Paperlogy faces used by puppid.co.kr; served locally. */
+@font-face {
+  font-family: 'Paperlogy Body';
+  src: url('/bus-assets/fonts/Paperlogy-Regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('/bus-assets/fonts/Paperlogy-Black.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "bus-wash-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "python build_bus.py",
+    "check": "node --check server.mjs && node --check admin-store.mjs && node --check dist/bus.js && node --check dist/admin.js",
+    "test": "node --test tests/admin.test.mjs",
+    "build:public": "node scripts/build-public.mjs"
+  }
+}
